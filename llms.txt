@@ -12,7 +12,7 @@
 - [CloudCorpRecords home](https://cloudcorprecords.github.io/): This site: who, what, and the machine-readable files.
 - [GitHub: CloudCorpRecords](https://github.com/CloudCorpRecords): 150+ public repositories, including Greenlight, mcpaudit, and shipcheck.
 - [Rene Turcios: portfolio](https://reneturcios.replit.app/): Live projects, press, case studies, and speaking.
-- [Clipwise](https://clipwise.replit.app/): AI video clipping; a web studio agents can also call via MCP.
+- Clipwise: AI video clipping; a web studio agents can also call via MCP.
 
 ## Machine files on this site
 
